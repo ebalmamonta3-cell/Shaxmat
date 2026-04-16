@@ -1,0 +1,44 @@
+*{
+    padding: 0
+    ;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: red;
+    
+
+
+}
+    
+
+.box{
+
+    width: 100px;
+    height: 100px;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.even_box > .box:nth-child(odd){
+    background-color: black;
+}
+.odd_box > .box:nth-child(even){
+    background-color: black;
+}
+
+.box > img{
+    width: 80%;
+}
+
+.box:hover{
+    background-color: rgb(145, 145, 145);
+}
+
